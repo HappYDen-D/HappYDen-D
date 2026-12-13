@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="176" viewBox="0 0 880 176" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="880" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0C10" />
+      <stop offset="55%" stop-color="#11121A" />
+      <stop offset="100%" stop-color="#170C13" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF2A5F" />
+      <stop offset="45%" stop-color="#FF2A5F" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#FF2A5F" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="glow" cx="84%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#FF2A5F" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FF2A5F" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1" />
+    </pattern>
+    <clipPath id="frame">
+      <path d="M 14 0 H 880 V 162 L 866 176 H 0 V 14 Z" />
+    </clipPath>
+    <style>
+      .pulse {
+        animation: pulseAnim 2.6s ease-in-out infinite;
+      }
+      @keyframes pulseAnim {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="880" height="176" fill="url(#bg)" />
+    <rect width="880" height="176" fill="url(#grid)" />
+    <rect width="880" height="176" fill="url(#glow)" />
+
+    <!-- Top & left crisp crimson edge -->
+    <rect x="0" y="0" width="880" height="2" fill="url(#accentLine)" />
+    <rect x="0" y="14" width="3" height="162" fill="#FF2A5F" />
+
+    <!-- Subtle diagonal decorative slashes on the right -->
+    <g opacity="0.14" stroke="#FF2A5F" stroke-width="1.2">
+      <line x1="650" y1="176" x2="730" y2="0" />
+      <line x1="668" y1="176" x2="748" y2="0" />
+      <line x1="686" y1="176" x2="766" y2="0" />
+    </g>
+
+    <!-- Minimal warning-triangle motif (matches avatar aesthetic) -->
+    <g transform="translate(746, 44)">
+      <polygon points="44,6 84,78 4,78" fill="#FF2A5F" fill-opacity="0.07" stroke="#FF2A5F" stroke-width="2" stroke-linejoin="round" />
+      <line x1="44" y1="30" x2="44" y2="54" stroke="#FF2A5F" stroke-width="3.2" stroke-linecap="round" />
+      <circle cx="44" cy="65" r="2.6" fill="#FF2A5F" />
+    </g>
+
+    <!-- Status line -->
+    <circle cx="40" cy="40" r="4" fill="#FF2A5F" class="pulse" />
+    <text x="54" y="44" fill="#FF5C85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2.4">
+      SYS // NIGHT SHIFT · BUILDER
+    </text>
+
+    <!-- Main Name -->
+    <text x="36" y="102" fill="#F5F5FA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="1.5">
+      HAPPYDEN
+    </text>
+
+    <!-- Subtitle -->
+    <text x="38" y="136" fill="#9A9AB5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="1.8">
+      DESKTOP TOOLS  /  LAUNCHERS  /  GAME MODS  /  BOTS &amp; INFRA
+    </text>
+
+    <!-- Outer hairline border -->
+    <path d="M 14 0.5 H 879.5 V 161.8 L 865.8 175.5 H 0.5 V 14 Z" fill="none" stroke="#262638" stroke-width="1" />
+  </g>
+</svg>
