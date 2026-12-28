@@ -52,5 +52,5 @@
 ---
 
 <p align="right">
-  <sub>Связаться → <a href="https://t.me/Hap_De"><b>Telegram @Hap_De</b></a></sub>
+  <sub>Связаться → <a href="https://t.me/fulned"><b>Telegram @Hap_De</b></a></sub>
 </p>
